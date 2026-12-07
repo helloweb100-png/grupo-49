@@ -2,9 +2,9 @@
 
 - Cliente: Pancho Pantera
 - Teléfono del cliente: +52 777 259 5019
-- 250 mensajes · del miércoles, 2 de diciembre de 2026 al viernes, 4 de diciembre de 2026
-- Archivos que envió el cliente: 176 (vienen en «Descargar archivos», con el mismo nombre que aparece aquí)
-- Descargada el viernes, 4 de diciembre de 2026, 14:10 · Horas en America/Mazatlan
+- 281 mensajes · del miércoles, 2 de diciembre de 2026 al sábado, 5 de diciembre de 2026
+- Archivos que envió el cliente: 186 (vienen en «Descargar archivos», con el mismo nombre que aparece aquí)
+- Descargada el lunes, 7 de diciembre de 2026, 15:46 · Horas en America/Mazatlan
 
 ## Cómo leer este archivo
 
@@ -662,4 +662,89 @@
 
 **[09:36] Cliente:**
 > De la vista nace el amor
+
+**[14:41] Equipo:**
+> Buenas tardes me confirma el area de desarrollo que sus cambios ya se realizaron
+
+**[14:41] Equipo:**
+> me podria confirmar que los puede visualizar 😊
+
+**[14:41] Equipo:**
+> puede acceder desde el mismo enlace  https://grupo-49.vercel.app/
+
+**[15:25] Cliente:** `[Imagen: 177-whatsapp-image-20261204-222555.jpg]`
+
+**[15:26] Cliente:**
+> Ese número de teléfono lo puede cambiar
+
+**[15:26] Cliente:**
+> Por el 777 430 44 52
+
+**[15:27] Cliente:**
+> Ahora sí y me mandá su número de cuenta porfa gracias
+
+**[15:29] Equipo:**
+> Perfecto!, el cambio del número lo comparto a desarrollo 🙂 Si gusta permítanos trabajar primero con sus cambios, denos unas horas y en cuanto estén listos le comparto los datos para el pago
+
+**[15:37] Cliente:** `[Sticker]`
+
+**[17:11] Equipo:**
+> Buenas tardes me confirma el area de desarrollo que sus cambios ya se realizaron
+
+**[17:12] Equipo:**
+> me podria confirmar que los puede visualizar 😊
+
+**[17:12] Equipo:**
+> puede acceder desde el mismo enlace https://grupo-49.vercel.app/
+
+**[18:42] Cliente:** `[Imagen: 178-whatsapp-image-20261205-014226.jpg]`
+> Porque sale esa dirección?
+
+**[18:42] Cliente:** `[Imagen: 179-whatsapp-image-20261205-014227.jpg]`
+
+**[18:46] Equipo:**
+> Una disculpa por eso!, ya vi sus capturas, el mapa quedó con otra ubicación 😊
+
+**[18:46] Equipo:**
+> ¿Me comparte la dirección o ubicación correcta de su negocio para pasarla a desarrollo?
+
+**[18:47] Cliente:**
+> Té la mando mañana . Porfa
+
+**[18:57] Equipo:**
+> Sin problema!, quedamos en espera de la dirección correcta para pasarla a desarrollo, el equipo de desarrollo trabaja de lunes a viernes así que se estaría realizando el lunes 🙂
+
+## sábado, 5 de diciembre de 2026
+
+**[14:53] Cliente:** `[Imagen: 180-whatsapp-image-20261205-215321.jpg]`
+
+**[14:53] Cliente:** `[Imagen: 181-whatsapp-image-20261205-215321.jpg]`
+
+**[14:53] Cliente:** `[Imagen: 182-whatsapp-image-20261205-215321.jpg]`
+
+**[14:53] Cliente:** `[Imagen: 183-whatsapp-image-20261205-215321.jpg]`
+
+**[14:53] Cliente:** `[Imagen: 184-whatsapp-image-20261205-215321.jpg]`
+
+**[14:53] Cliente:** `[Imagen: 185-whatsapp-image-20261205-215322.jpg]`
+
+**[14:56] Cliente:**
+> Póngale también ése logo en el detallado automotriz porfa
+
+**[14:56] Cliente:** `[Documento: 186-master logo vector.pdf]`
+
+**[15:01] Equipo:**
+> Perfecto!, el logo de Master Shine para el detallado automotriz lo comparto a desarrollo 🙂
+
+**[15:01] Equipo:**
+> El equipo de desarrollo trabaja de lunes a viernes, así que sus cambios se estarán realizando el día lunes y en cuanto queden le aviso
+
+**[15:01] Equipo:**
+> ¿Serían los únicos cambios?
+
+**[15:02] Cliente:**
+> Si ya . Y me manda su número de cuenta
+
+**[15:11] Equipo:**
+> Muy bien!, si gusta permítanos trabajar primero con sus cambios; el equipo de desarrollo los estará realizando el día lunes y en cuanto queden listos le aviso para retomar el pago 🙂
 

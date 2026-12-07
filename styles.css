@@ -394,6 +394,7 @@ html.js:not(.js-ok) .wins { animation: winSafe .01s linear 5s forwards; }
 @keyframes flashD { 0% { transform: translateX(0) skewX(-20deg); } 55%, 100% { transform: translateX(560%) skewX(-20deg); } }
 .det-shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(7,11,18,.1) 30%, var(--graph) 100%); }
 .det-body { position: relative; margin-top: -90px; }
+.det-logo { display: block; width: clamp(96px, 11vw, 148px); height: auto; margin-bottom: 18px; filter: drop-shadow(0 4px 18px rgba(0,0,0,.45)); }
 .chips { display: flex; flex-wrap: wrap; gap: 10px; margin: 28px 0; }
 .chips li { display: inline-flex; align-items: center; gap: 8px; padding: 12px 18px; border-radius: 999px; background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.16); font-weight: 500; font-size: .95rem; }
 .chips .ic { color: var(--blue-l); width: 1.1em; height: 1.1em; }
